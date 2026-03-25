@@ -1,6 +1,6 @@
 # LEM Experiments
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PLACEHOLDER.svg)](https://doi.org/10.5281/zenodo.PLACEHOLDER)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19220582.svg)](https://doi.org/10.5281/zenodo.19220582)
 
 Reproducible experiments for the paper:
 
@@ -82,7 +82,7 @@ If you use this code or data, please cite:
   title        = {LEM Experiments: Reproducible Validation for LLM Exposure Monitoring},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.PLACEHOLDER},
+  doi          = {10.5281/zenodo.19220582},
   url          = {https://github.com/crabsatellite/lem-experiments}
 }
 ```
