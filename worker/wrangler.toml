@@ -1,0 +1,12 @@
+name = "lem-pilot-endpoint"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+# To deploy: create a KV namespace and update the id below.
+#   npx wrangler kv namespace create "EVENTS"
+# Then optionally add a route to your domain:
+#   routes = [{ pattern = "your-subdomain.example.com/*", zone_id = "your-zone-id" }]
+
+[[kv_namespaces]]
+binding = "EVENTS"
+id = "your-kv-namespace-id"

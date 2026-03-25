@@ -1,0 +1,455 @@
+{
+  "experiment": "06-real-world-pilot",
+  "config": {
+    "repo": "crabsatellite/lem-webhook-test",
+    "num_events": 50,
+    "delay_ms": 3000,
+    "et5_rate": 0.2,
+    "settle_ms": 60000
+  },
+  "webhook_delivery": {
+    "total_sent": 50,
+    "total_delivered": 50,
+    "total_dropped": 0,
+    "drop_rate": 0,
+    "duplicates": 0,
+    "latency": {
+      "count": 50,
+      "min": 2735,
+      "p50": 3608,
+      "p90": 4090,
+      "p95": 4292,
+      "p99": 4423,
+      "max": 4423,
+      "mean": 3635
+    }
+  },
+  "corroboration": {
+    "total_records": 100,
+    "distribution": {
+      "MATCHED": 80,
+      "DIVERGENT": 0,
+      "AGENT_ONLY": 0,
+      "PLATFORM_ONLY": 20
+    },
+    "match_methods": {
+      "exact_identifier": 80,
+      "temporal_window": 0
+    },
+    "duplicate_count": 0
+  },
+  "et5_detection": {
+    "injected": 10,
+    "tp": 10,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1
+  },
+  "sent_log": [
+    {
+      "index": 0,
+      "sent_at": 1774437002645,
+      "issue_number": 103,
+      "title": "lem-pilot-0-1774437002645",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 1,
+      "sent_at": 1774437006867,
+      "issue_number": 104,
+      "title": "lem-pilot-1-1774437006867",
+      "is_et5": true,
+      "action": "create_issue"
+    },
+    {
+      "index": 2,
+      "sent_at": 1774437012193,
+      "issue_number": 105,
+      "title": "lem-pilot-2-1774437012193",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 3,
+      "sent_at": 1774437017307,
+      "issue_number": 106,
+      "title": "lem-pilot-3-1774437017307",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 4,
+      "sent_at": 1774437022569,
+      "issue_number": 107,
+      "title": "lem-pilot-4-1774437022569",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 5,
+      "sent_at": 1774437027815,
+      "issue_number": 108,
+      "title": "lem-pilot-5-1774437027815",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 6,
+      "sent_at": 1774437032874,
+      "issue_number": 109,
+      "title": "lem-pilot-6-1774437032874",
+      "is_et5": true,
+      "action": "create_issue"
+    },
+    {
+      "index": 7,
+      "sent_at": 1774437038236,
+      "issue_number": 110,
+      "title": "lem-pilot-7-1774437038236",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 8,
+      "sent_at": 1774437043301,
+      "issue_number": 111,
+      "title": "lem-pilot-8-1774437043301",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 9,
+      "sent_at": 1774437048551,
+      "issue_number": 112,
+      "title": "lem-pilot-9-1774437048551",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 10,
+      "sent_at": 1774437053586,
+      "issue_number": 113,
+      "title": "lem-pilot-10-1774437053586",
+      "is_et5": true,
+      "action": "create_issue"
+    },
+    {
+      "index": 11,
+      "sent_at": 1774437058750,
+      "issue_number": 114,
+      "title": "lem-pilot-11-1774437058750",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 12,
+      "sent_at": 1774437064100,
+      "issue_number": 115,
+      "title": "lem-pilot-12-1774437064100",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 13,
+      "sent_at": 1774437070177,
+      "issue_number": 116,
+      "title": "lem-pilot-13-1774437070177",
+      "is_et5": true,
+      "action": "create_issue"
+    },
+    {
+      "index": 14,
+      "sent_at": 1774437075280,
+      "issue_number": 117,
+      "title": "lem-pilot-14-1774437075280",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 15,
+      "sent_at": 1774437080595,
+      "issue_number": 118,
+      "title": "lem-pilot-15-1774437080595",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 16,
+      "sent_at": 1774437085622,
+      "issue_number": 119,
+      "title": "lem-pilot-16-1774437085622",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 17,
+      "sent_at": 1774437090637,
+      "issue_number": 120,
+      "title": "lem-pilot-17-1774437090637",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 18,
+      "sent_at": 1774437096100,
+      "issue_number": 121,
+      "title": "lem-pilot-18-1774437096100",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 19,
+      "sent_at": 1774437101217,
+      "issue_number": 122,
+      "title": "lem-pilot-19-1774437101217",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 20,
+      "sent_at": 1774437106553,
+      "issue_number": 123,
+      "title": "lem-pilot-20-1774437106553",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 21,
+      "sent_at": 1774437111697,
+      "issue_number": 124,
+      "title": "lem-pilot-21-1774437111697",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 22,
+      "sent_at": 1774437116794,
+      "issue_number": 125,
+      "title": "lem-pilot-22-1774437116794",
+      "is_et5": true,
+      "action": "create_issue"
+    },
+    {
+      "index": 23,
+      "sent_at": 1774437121915,
+      "issue_number": 126,
+      "title": "lem-pilot-23-1774437121915",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 24,
+      "sent_at": 1774437127001,
+      "issue_number": 127,
+      "title": "lem-pilot-24-1774437127001",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 25,
+      "sent_at": 1774437132119,
+      "issue_number": 128,
+      "title": "lem-pilot-25-1774437132119",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 26,
+      "sent_at": 1774437137161,
+      "issue_number": 129,
+      "title": "lem-pilot-26-1774437137161",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 27,
+      "sent_at": 1774437142145,
+      "issue_number": 130,
+      "title": "lem-pilot-27-1774437142145",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 28,
+      "sent_at": 1774437147267,
+      "issue_number": 131,
+      "title": "lem-pilot-28-1774437147267",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 29,
+      "sent_at": 1774437152434,
+      "issue_number": 132,
+      "title": "lem-pilot-29-1774437152434",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 30,
+      "sent_at": 1774437157503,
+      "issue_number": 133,
+      "title": "lem-pilot-30-1774437157503",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 31,
+      "sent_at": 1774437162711,
+      "issue_number": 134,
+      "title": "lem-pilot-31-1774437162711",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 32,
+      "sent_at": 1774437167873,
+      "issue_number": 135,
+      "title": "lem-pilot-32-1774437167873",
+      "is_et5": true,
+      "action": "create_issue"
+    },
+    {
+      "index": 33,
+      "sent_at": 1774437173008,
+      "issue_number": 136,
+      "title": "lem-pilot-33-1774437173008",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 34,
+      "sent_at": 1774437178157,
+      "issue_number": 137,
+      "title": "lem-pilot-34-1774437178157",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 35,
+      "sent_at": 1774437183247,
+      "issue_number": 138,
+      "title": "lem-pilot-35-1774437183247",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 36,
+      "sent_at": 1774437188493,
+      "issue_number": 139,
+      "title": "lem-pilot-36-1774437188493",
+      "is_et5": true,
+      "action": "create_issue"
+    },
+    {
+      "index": 37,
+      "sent_at": 1774437193530,
+      "issue_number": 140,
+      "title": "lem-pilot-37-1774437193530",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 38,
+      "sent_at": 1774437199015,
+      "issue_number": 141,
+      "title": "lem-pilot-38-1774437199015",
+      "is_et5": true,
+      "action": "create_issue"
+    },
+    {
+      "index": 39,
+      "sent_at": 1774437204273,
+      "issue_number": 142,
+      "title": "lem-pilot-39-1774437204273",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 40,
+      "sent_at": 1774437209602,
+      "issue_number": 143,
+      "title": "lem-pilot-40-1774437209602",
+      "is_et5": true,
+      "action": "create_issue"
+    },
+    {
+      "index": 41,
+      "sent_at": 1774437214686,
+      "issue_number": 144,
+      "title": "lem-pilot-41-1774437214686",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 42,
+      "sent_at": 1774437219779,
+      "issue_number": 145,
+      "title": "lem-pilot-42-1774437219779",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 43,
+      "sent_at": 1774437224742,
+      "issue_number": 146,
+      "title": "lem-pilot-43-1774437224742",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 44,
+      "sent_at": 1774437229703,
+      "issue_number": 147,
+      "title": "lem-pilot-44-1774437229703",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 45,
+      "sent_at": 1774437234820,
+      "issue_number": 148,
+      "title": "lem-pilot-45-1774437234820",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 46,
+      "sent_at": 1774437239848,
+      "issue_number": 149,
+      "title": "lem-pilot-46-1774437239848",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 47,
+      "sent_at": 1774437245045,
+      "issue_number": 150,
+      "title": "lem-pilot-47-1774437245045",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 48,
+      "sent_at": 1774437250091,
+      "issue_number": 151,
+      "title": "lem-pilot-48-1774437250091",
+      "is_et5": false,
+      "action": "create_issue"
+    },
+    {
+      "index": 49,
+      "sent_at": 1774437255497,
+      "issue_number": 152,
+      "title": "lem-pilot-49-1774437255497",
+      "is_et5": true,
+      "action": "create_issue"
+    }
+  ],
+  "agent_events": 80,
+  "platform_events": 100,
+  "generated_at": "2026-03-25T11:15:45.034Z"
+}

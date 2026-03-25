@@ -1,0 +1,15 @@
+{
+  "name": "lem-experiments",
+  "version": "1.0.0",
+  "description": "Reproducible experiments for the LEM (LLM Exposure Monitoring) paper",
+  "private": true,
+  "scripts": {
+    "reproduce": "node experiments/01-reproduce.js",
+    "sweep": "node experiments/02-sweep.js",
+    "baseline": "node experiments/03-baseline.js",
+    "multirun": "node experiments/04-multirun.js",
+    "webhook-probe": "node experiments/05-webhook-probe.js",
+    "pilot": "node experiments/06-real-world-pilot.js",
+    "all-sim": "node experiments/01-reproduce.js && node experiments/02-sweep.js && node experiments/03-baseline.js && node experiments/04-multirun.js"
+  }
+}

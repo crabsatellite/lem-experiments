@@ -1,0 +1,55 @@
+{
+  "experiment": "01-reproduce",
+  "seed": "aegis-corroboration-poc-2026",
+  "config": {
+    "totalEvents": 200,
+    "workdayHours": 8,
+    "et5Min": 15,
+    "et5Max": 20,
+    "webhookDropRate": 0.05,
+    "webhookDelayRate": 0.1,
+    "webhookDelayMaxMs": 60000,
+    "webhookDuplicateRate": 0.02
+  },
+  "metadata": {
+    "agentId": "agent-codex-7b",
+    "repo": "acme-corp/backend-api",
+    "baseTime": "2026-03-25T09:00:00.000Z",
+    "endTime": "2026-03-25T17:00:00.000Z",
+    "totalPlatformEvents": 131,
+    "totalAgentEvents": 90,
+    "totalET5Injected": 19,
+    "totalWebhookIssues": 23
+  },
+  "metrics": {
+    "total_records": 169,
+    "distribution": {
+      "MATCHED": 38,
+      "DIVERGENT": 12,
+      "AGENT_ONLY": 40,
+      "PLATFORM_ONLY": 79
+    },
+    "et5": {
+      "injected": 19,
+      "tp": 19,
+      "fp": 60,
+      "fn": 0,
+      "precision": 0.2405,
+      "recall": 1,
+      "f1": 0.3878
+    },
+    "matching": {
+      "exact": 39,
+      "temporal": 11,
+      "total": 50,
+      "divergent": 12
+    },
+    "webhook": {
+      "dropped": 5,
+      "delayed": 16,
+      "duplicated": 2,
+      "avg_delay_ms": 33042
+    }
+  },
+  "generated_at": "2026-03-25T11:37:30.923Z"
+}
