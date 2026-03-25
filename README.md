@@ -1,5 +1,7 @@
 # LEM Experiments
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PLACEHOLDER.svg)](https://doi.org/10.5281/zenodo.PLACEHOLDER)
+
 Reproducible experiments for the paper:
 
 > **LLM Exposure Monitoring: A Security Framework for Recording AI Agent Data Access Across Heterogeneous Platforms**
@@ -51,7 +53,7 @@ Requires infrastructure setup:
    ```
 3. Run: `npm run pilot`
 
-The pre-computed results in `results/06-real-world-pilot.json` were generated against this repository's own issue tracker (see closed issues).
+The pre-computed results in `results/06-real-world-pilot.json` were generated against this repository's own issue tracker. The [152 closed issues](https://github.com/crabsatellite/lem-experiments/issues?q=is%3Aissue+is%3Aclosed) are experimental artifacts: each issue was created via the GitHub API during the pilot run, with timestamps and webhook delivery records serving as independently verifiable evidence of real webhook traffic.
 
 ## Key Results
 
@@ -69,6 +71,21 @@ The pre-computed results in `results/06-real-world-pilot.json` were generated ag
 - Node.js >= 14
 - No external dependencies for simulation experiments (01-04)
 - GitHub API access + Cloudflare Workers account for experiments 05-06
+
+## Citation
+
+If you use this code or data, please cite:
+
+```
+@misc{lem-experiments-2026,
+  author       = {Li, Tianyu},
+  title        = {LEM Experiments: Reproducible Validation for LLM Exposure Monitoring},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.PLACEHOLDER},
+  url          = {https://github.com/crabsatellite/lem-experiments}
+}
+```
 
 ## License
 
