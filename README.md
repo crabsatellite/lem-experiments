@@ -1,85 +1,28 @@
-# LEM Experiments
+# Evidence for missing event reports
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19220582.svg)](https://doi.org/10.5281/zenodo.19220582)
+Download the [paper and ExposureEvidence.zip](https://doi.org/10.5281/zenodo.19112060). Use the unpacked archive, or copy both input files from results/ to the same directory as measure.py and the schema. Use a clean directory with Python 3.12, jsonschema 4.18 or newer in the 4.x series, and Node.js 18.19.1. No credentials or connection to a service are needed for these calculations.
 
-Reproducible experiments for the paper:
+    python measure.py
+    python threshold.py
+    node corroboration-simulation.js --exp 1 --seed 2026
+    node corroboration-simulation.js --exp 7 --seed 2026
 
-> **LLM Exposure Monitoring: A Security Framework for Recording AI Agent Data Access Across Heterogeneous Platforms**
+1. The 100 raw run counts and the controlled issue-tracker exercise come from the 25 March software release https://doi.org/10.5281/zenodo.19220583 and the corresponding repository state 73986e4fa780fbccdaf2331de88479fd3422159d. For the two archived inputs use results/04-multirun.json and results/06-real-world-pilot.json. In the archive the file 04-multirun.json has SHA-256 85cead4954fbeade683193e451649af54a5e9204eb7c1955feb387dd2d1b59ab. The Python program reads raw counts, calculates each run's ratios and then pools the counts separately. There are 50 issues and 100 platform actions. The delivery summary has 50 observations.
+2. The single-file simulator is a separate implementation. The seed-2026 equivalent of Table 11 is experiment 1. Experiments 3b, 2, 3, 5 and 6 supply the point estimates for Tables 12, 17, 18, 19 and 21 of https://doi.org/10.5281/zenodo.19278078 . Experiment 7 uses event-level loss and distinct random seeds for the two arms. It should not be used to recover the aggregate-noise Table 14. No claim about the identity of the historical executable is implied by numerical agreement. The Node console output in reference-A.json and reference-B.json includes rounded diagnostics. Treat a printed p value of zero as rounding, not as an exact test.
+3. The paired Python experiment is a third design. The same event draws are reused across all filter choices. It assumes conditional retention rates and tests neither a deployed classifier nor the effect of adopting an interchange format. In paired-results.json the order of means is TP, FP, FN, precision, recall, F1. The order of pooled scores is precision, recall, F1. Compare the second command to finite-diagnostics.json. The ten tests include a deliberately unverified all-zero digest and an impossible date. Format validation alone cannot authenticate a producer.
 
-## Structure
+The paper and script are separate artifacts. The software is MIT licensed. The article is CC BY 4.0.
 
-```
-src/                 Core modules (zero external dependencies)
-  engine.js            Dual-stream corroboration engine (exact + temporal matching)
-  generator.js         Synthetic event stream generator with ET5 injection
-  metrics.js           Detection metrics (precision, recall, F1, CI)
-  prng.js              Seeded PRNG (xoshiro128**) for reproducibility
+## Repository layout
 
-experiments/         Experiment scripts
-  01-reproduce.js      Single-run reproduction of paper results
-  02-sweep.js          Parameter sensitivity sweep (ET5 rate, temporal window, drop rate)
-  03-baseline.js       Baseline comparison: full vs temporal-only vs exact-only
-  04-multirun.js       100-run statistical analysis with 95% CIs
-  05-webhook-probe.js  GitHub webhook delivery measurement
-  06-real-world-pilot.js  Real-world pilot with live GitHub webhooks
-
-worker/              Cloudflare Worker for webhook endpoint (KV-backed)
-results/             Pre-computed results (JSON + CSV)
-```
-
-## Quick Start
-
-```bash
-# Run all simulation experiments (no network, no API keys needed)
-npm run all-sim
-
-# Run individually
-npm run reproduce    # Experiment 01
-npm run sweep        # Experiment 02
-npm run baseline     # Experiment 03
-npm run multirun     # Experiment 04
-```
-
-## Real-World Pilot (Experiment 06)
-
-Requires infrastructure setup:
-
-1. Deploy the Cloudflare Worker in `worker/` (see `wrangler.toml`)
-2. Set environment variables:
-   ```bash
-   export GITHUB_TOKEN="..."           # PAT with repo + admin:repo_hook scope
-   export GITHUB_TEST_REPO="user/repo" # Test repository
-   export WEBHOOK_ENDPOINT="https://your-worker.example.com"
-   ```
-3. Run: `npm run pilot`
-
-The pre-computed results in `results/06-real-world-pilot.json` were generated against this repository's own issue tracker. The [152 closed issues](https://github.com/crabsatellite/lem-experiments/issues?q=is%3Aissue+is%3Aclosed) are experimental artifacts: each issue was created via the GitHub API during the pilot run, with timestamps and webhook delivery records serving as independently verifiable evidence of real webhook traffic.
-
-## Key Results
-
-| Metric | Simulation (N=100) | Real-World Pilot (N=50) |
-|--------|-------------------|------------------------|
-| Recall | 0.983 [0.978, 0.989] | 1.000 |
-| Precision | 0.223 (at ~10% rate) | 1.000 (at 20% rate) |
-| F1 | 0.363 | 1.000 |
-| Webhook drop | 5.0% (modeled) | 0.0% (measured) |
-| Webhook duplicates | 2.0% (modeled) | 0 (measured) |
-| Latency p50 / p99 | modeled | 3,608 ms / 4,423 ms |
-
-## Requirements
-
-- Node.js >= 14
-- No external dependencies for simulation experiments (01-04)
-- GitHub API access + Cloudflare Workers account for experiments 05-06
+The original modular simulator remains in src/ and experiments/. Its output series is distinct from the single-file simulator. The pilot is an archived exercise. No network interaction is needed to check the tables in the article.
 
 ## Citation
 
-If you use this code or data, please cite:
-
-```
+```bibtex
 @misc{lem-experiments-2026,
-  author       = {Li, Tianyu},
-  title        = {LEM Experiments: Reproducible Validation for LLM Exposure Monitoring},
+  author       = {Li, Alex Chengyu},
+  title        = {LEM Paper Experiments},
   year         = {2026},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.19220582},

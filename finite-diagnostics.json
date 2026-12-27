@@ -1,0 +1,46 @@
+{
+  "finite_diagnostics": [
+    {
+      "recovery": 0.0,
+      "background": 0.01,
+      "min_true": 10,
+      "no_false": 291,
+      "unfiltered": 0
+    },
+    {
+      "recovery": 0.0,
+      "background": 0.05,
+      "min_true": 10,
+      "no_false": 29,
+      "unfiltered": 0
+    },
+    {
+      "recovery": 0.0,
+      "background": 0.1,
+      "min_true": 10,
+      "no_false": 1,
+      "unfiltered": 0
+    },
+    {
+      "recovery": 0.8,
+      "background": 0.01,
+      "min_true": 10,
+      "no_false": 285,
+      "unfiltered": 0
+    },
+    {
+      "recovery": 0.8,
+      "background": 0.05,
+      "min_true": 10,
+      "no_false": 25,
+      "unfiltered": 0
+    },
+    {
+      "recovery": 0.8,
+      "background": 0.1,
+      "min_true": 10,
+      "no_false": 0,
+      "unfiltered": 0
+    }
+  ]
+}

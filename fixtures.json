@@ -1,0 +1,170 @@
+[
+  {
+    "id": "syntactic-only",
+    "accept": true,
+    "record": {
+      "schema_version": "1.0",
+      "event_id": "p-18",
+      "observer": "platform",
+      "occurred_at": "2026-03-19T12:00:00Z",
+      "actor": "assistant-12",
+      "event_type": "context.ingest",
+      "resource_id": "fixture-3",
+      "request_id": "request-1",
+      "scope": "project-2",
+      "source": "catalog",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "read",
+    "accept": true,
+    "record": {
+      "schema_version": "1.0",
+      "event_id": "p-18",
+      "observer": "platform",
+      "occurred_at": "2026-03-19T12:00:00Z",
+      "actor": "assistant-12",
+      "event_type": "resource.read",
+      "resource_id": "fixture-3",
+      "request_id": "request-1",
+      "scope": "project-2",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "reject-resource_id",
+    "accept": false,
+    "record": {
+      "schema_version": "1.0",
+      "event_id": "p-18",
+      "observer": "platform",
+      "occurred_at": "2026-03-19T12:00:00Z",
+      "actor": "assistant-12",
+      "event_type": "context.ingest",
+      "request_id": "request-1",
+      "scope": "project-2",
+      "source": "catalog",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "reject-source",
+    "accept": false,
+    "record": {
+      "schema_version": "1.0",
+      "event_id": "p-18",
+      "observer": "platform",
+      "occurred_at": "2026-03-19T12:00:00Z",
+      "actor": "assistant-12",
+      "event_type": "context.ingest",
+      "resource_id": "fixture-3",
+      "request_id": "request-1",
+      "scope": "project-2",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "reject-digest",
+    "accept": false,
+    "record": {
+      "schema_version": "1.0",
+      "event_id": "p-18",
+      "observer": "platform",
+      "occurred_at": "2026-03-19T12:00:00Z",
+      "actor": "assistant-12",
+      "event_type": "context.ingest",
+      "resource_id": "fixture-3",
+      "request_id": "request-1",
+      "scope": "project-2",
+      "source": "catalog",
+      "digest": "0000"
+    }
+  },
+  {
+    "id": "reject-occurred_at",
+    "accept": false,
+    "record": {
+      "schema_version": "1.0",
+      "event_id": "p-18",
+      "observer": "platform",
+      "occurred_at": "yesterday",
+      "actor": "assistant-12",
+      "event_type": "context.ingest",
+      "resource_id": "fixture-3",
+      "request_id": "request-1",
+      "scope": "project-2",
+      "source": "catalog",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "reject-scope",
+    "accept": false,
+    "record": {
+      "schema_version": "1.0",
+      "event_id": "p-18",
+      "observer": "platform",
+      "occurred_at": "2026-03-19T12:00:00Z",
+      "actor": "assistant-12",
+      "event_type": "context.ingest",
+      "resource_id": "fixture-3",
+      "request_id": "request-1",
+      "scope": "",
+      "source": "catalog",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "reject-extra",
+    "accept": false,
+    "record": {
+      "schema_version": "1.0",
+      "event_id": "p-18",
+      "observer": "platform",
+      "occurred_at": "2026-03-19T12:00:00Z",
+      "actor": "assistant-12",
+      "event_type": "context.ingest",
+      "resource_id": "fixture-3",
+      "request_id": "request-1",
+      "scope": "project-2",
+      "source": "catalog",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "extra": "unknown"
+    }
+  },
+  {
+    "id": "reject-schema_version",
+    "accept": false,
+    "record": {
+      "schema_version": "2.0",
+      "event_id": "p-18",
+      "observer": "platform",
+      "occurred_at": "2026-03-19T12:00:00Z",
+      "actor": "assistant-12",
+      "event_type": "context.ingest",
+      "resource_id": "fixture-3",
+      "request_id": "request-1",
+      "scope": "project-2",
+      "source": "catalog",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  {
+    "id": "reject-bad-day",
+    "accept": false,
+    "record": {
+      "schema_version": "1.0",
+      "event_id": "p-18",
+      "observer": "platform",
+      "occurred_at": "2026-02-30T11:22:33Z",
+      "actor": "assistant-12",
+      "event_type": "context.ingest",
+      "resource_id": "fixture-3",
+      "request_id": "request-1",
+      "scope": "project-2",
+      "source": "catalog",
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  }
+]
